@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found — Hidaya Hasib</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0C0C0D">
+  <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.css">
+  <style>
+    .nf { position: relative; min-height: 100vh; min-height: 100svh; display: grid; place-items: center; padding: 6rem var(--gutter); overflow: hidden; text-align: center; }
+    .nf::before { content: ""; position: absolute; width: 60vmax; aspect-ratio: 1; border: 1px solid var(--accent-line); border-radius: 50%; }
+    .nf__inner { position: relative; display: grid; justify-items: center; gap: 1.5rem; }
+    .nf__code { font-family: var(--font-display); font-size: clamp(7rem, 28vw, 17rem); font-weight: 700; line-height: .8; letter-spacing: -.07em; color: transparent; -webkit-text-stroke: 1px var(--accent); }
+    .nf .section-lead { justify-self: center; }
+  </style>
+</head>
+<body>
+  <main class="nf">
+    <div class="nf__inner">
+      <a class="brand" href="/" aria-label="Hidaya Hasib, home">
+        <svg class="brand__mark" viewBox="0 0 64 64" aria-hidden="true"><path class="mark-a" d="M14 14v36M32 14v36M50 14v36M14 36h18"/><path class="mark-b" d="M32 28h18"/></svg>
+        <span class="brand__name" aria-hidden="true">Hidaya Hasib<span class="brand__dot">.</span></span>
+      </a>
+      <p class="nf__code" aria-hidden="true">404</p>
+      <h1 class="section-title">This page wandered off.</h1>
+      <p class="section-lead">The link may be broken, or the page may have moved.</p>
+      <a class="btn btn--primary btn--lg" href="/">Back to the portfolio</a>
+    </div>
+  </main>
+</body>
+</html>

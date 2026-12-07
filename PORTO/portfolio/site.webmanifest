@@ -1,0 +1,15 @@
+{
+  "name": "Hidaya Hasib — Portfolio",
+  "short_name": "Hidaya Hasib",
+  "description": "Portfolio of Muhammad Alif Hidayatullah Hasib, Information Systems student at Institut Teknologi PLN.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0C0C0D",
+  "theme_color": "#0C0C0D",
+  "icons": [
+    { "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
